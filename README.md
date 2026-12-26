@@ -4,7 +4,9 @@
 # Linux Security Baseline Audit & Hardening
 
 <p align="center">
-  <img src="linux-security-audit-banner.png" alt="Linux Security Baseline Audit Banner" width="100%">
+  <img src="./linux-security-audit-banner.png"
+       alt="Linux Security Baseline Audit Banner"
+       width="100%">
 </p>
 
 <p align="center">
