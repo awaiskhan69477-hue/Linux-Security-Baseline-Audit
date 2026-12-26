@@ -1,2 +1,4 @@
-# Linux-Security-Baseline-Audit
-Linux Security Baseline Audit and Hardening project using Ubuntu, UFW, systemd, and Splunk. Includes security assessments, configuration improvements, and post-hardening verification.
+
+<img width="1672" height="941" alt="linux-security-audit-banner png" src="https://github.com/user-attachments/assets/a2ab36a1-dbd5-4fba-84e1-25edbc3c70df" />
+
+
