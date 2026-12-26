@@ -3,7 +3,9 @@
 
 # Linux Security Baseline Audit & Hardening
 
-![Linux Security Audit Banner](linux-security-audit-banner.png)
+<p align="center">
+  <img src="linux-security-audit-banner.png" alt="Linux Security Baseline Audit Banner" width="100%">
+</p>
 
 <p align="center">
   <strong>Linux Security Assessment | System Hardening | Security Verification</strong>
